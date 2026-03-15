@@ -40,13 +40,13 @@
 
 ## 📊 GitHub Stats
 
-![Dheeraj's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical)
+![Dheeraj's GitHub stats](https://github-readme-stats.vercel.app/api?username=dheerajprajapati33&show_icons=true&theme=radical)
 
 ---
 
 ## 🔗 Connect With Me
 
-- 💼 LinkedIn: [My LinkedIn](www.linkedin.com/in/dheeraj-prajapati-231ab7296)
+- 💼 LinkedIn: [My LinkedIn](https://www.linkedin.com/in/dheeraj-prajapati-231ab7296)
 - 🌐 Portfolio: [My Portfolio](https://dheerajportfolios.netlify.app/)
 - 📧 Email: dheeraj786124@gmail.com
 
