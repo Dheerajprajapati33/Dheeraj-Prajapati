@@ -3,7 +3,7 @@
 💻 Software Engineer  
 🚀 Interested In
 
-- Full Stack Development/ Web Development
+- Full Stack Development/ React native developer
 - Frontend Development (React.js)
 - Building Interactive Web Applications
 - UI Design and Responsive Layouts
